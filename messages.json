@@ -1,0 +1,7 @@
+{"messageID":"6980884951","numSent":1,"recipient":"+27683119001","message":"good morning","hash":"69:1:GOODMORNING","status":"sent","timestamp":"2026-05-23T22:36:27.7655622"}
+{"messageID":"8183803185","numSent":2,"recipient":"+27683119001","message":"Good day","hash":"81:2:GOODDAY","status":"sent","timestamp":"2026-05-23T22:36:51.1001794"}
+{"messageID":"3837926088","numSent":1,"recipient":"+27718693002","message":"First","hash":"38:1:FIRSTFIRST","status":"sent","timestamp":"2026-05-24T22:08:19.226722"}
+{"messageID":"7658868913","numSent":2,"recipient":"+27718693002","message":"Second","hash":"76:2:SECONDSECOND","status":"sent","timestamp":"2026-05-24T22:08:19.2327377"}
+{"messageID":"9191964815","numSent":1,"recipient":"+27718693002","message":"Hi Mike, can you join us for dinner tonight?","hash":"91:1:HITONIGHT","status":"sent","timestamp":"2026-05-24T22:08:19.2702751"}
+{"messageID":"1263670915","numSent":1,"recipient":"+27718693002","message":"Hello world","hash":"12:1:HELLOWORLD","status":"sent","timestamp":"2026-05-24T22:08:19.3588215"}
+{"messageID":"7832902210","numSent":1,"recipient":"+27718693002","message":"Hi Mike, can you join us for dinner tonight?","hash":"78:1:HITONIGHT","status":"stored","timestamp":"2026-05-24T22:08:19.418822"}
